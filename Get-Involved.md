@@ -4,7 +4,7 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 
 | Time (Eastern Time)      | Topic                     | Details  |
 | ------------------------ |:-------------------------:| ---------------------------:|
-| **Jan 21, 2018 8:00 AM** | SmartCities               | |
+| **Jan 21, 2018 8:00 AM** | SmartCities               | [[...]](##)|
 | Jan 21, 2018 8:00 AM | 
 | Jan 28, 2018 8:00 AM |
 | Feb 4, 2018 8:00 AM  |
@@ -55,3 +55,14 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 | Dec 16, 2018 8:00 AM |
 | Dec 23, 2018 8:00 AM |
 | Dec 30, 2018 8:00 AM |
+
+## SmartCities
+For this weekend we are looking at:
+- **#6-mvp-smart-cities** initial endeavours
+- How we could use:
+  - [Minecraft](https://minecraft.net) (to make kids aware of this), 
+  - [Carla Simulator](https://github.com/carla-simulator/carla)
+  - [TrueVision](https://www.truevision.ai/)
+
+  to build 3D maps of our cities and then feed real data in these maps, simulate different scenarios, and help improve the infrastructure of smart cities.
+- As part of this we'll need **#3-mvp-smart-camera** to collect datasets and real-time data, with improved localization (GPS + IMU + Camera  and Lidar where possible), so traffic sign detection would be a good start, if possible on Android devices (they are cheap and have good GPS + IMU + Camera), that way we get more people to provide data.
