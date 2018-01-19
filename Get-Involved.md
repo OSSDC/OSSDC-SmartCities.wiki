@@ -4,7 +4,7 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 
 | Time (Eastern Time)      | Topic                     | Details  |
 | ------------------------ |:-------------------------:| ---------------------------:|
-| **Jan 21, 2018 8:00 AM** | SmartCities               | [[...]](##SmartCities)|
+| **Jan 21, 2018 8:00 AM** | SmartCities               | [[...]](## SmartCities)|
 | Jan 21, 2018 8:00 AM | 
 | Jan 28, 2018 8:00 AM |
 | Feb 4, 2018 8:00 AM  |
@@ -56,7 +56,7 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 | Dec 23, 2018 8:00 AM |
 | Dec 30, 2018 8:00 AM |
 
-##SmartCities
+## SmartCities
 For this weekend we are looking at:
 - **#6-mvp-smart-cities** initial endeavours
 - How we could use:
