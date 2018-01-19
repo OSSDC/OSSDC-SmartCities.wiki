@@ -1,5 +1,5 @@
 - **Slack:** We invite everyone to join the conversation and participate in OSSDC Slack team 
-If you have not registered yet on OSSDC Slack, here you can get an invitation to join the team: [Slack](join.ossdc.org)
+If you have not registered yet on OSSDC Slack, here you can get an invitation to join the team: [Slack](http://join.ossdc.org)
 - **Meeting:** a recurring weekly virtual meeting (voice, video, screen sharing) on every Sunday at 8AM EST (1PM GMT). 
 
 | Time (Eastern Time)      | Topic                     | Details  |
