@@ -3,9 +3,9 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 - **Meeting:** a recurring weekly virtual meeting (voice, video, screen sharing) on every Sunday at 8AM EST (1PM GMT). 
 
 | Time (Eastern Time)      | Topic                     | Details  |
-| :------------------------ |:-------------------------:| :---------------------------:|
-| **Jan 21, 2018 8:00 AM** | **SmartCities**            | [[...]](#smartcities)        |
-| **Feb 4, 2018 8:00 AM**  | **Demos**                  | [[...]](#demos)              |
+| :------------------------ |:-------------------------| :---------------------------:|
+| **Jan 21, 2018 8:00 AM** | **SmartCities**           | [[...]](#smartcities)        |
+| **Feb 4, 2018 8:00 AM**  | **Demos**                 | [[...]](#demos)              |
 | Feb 11, 2018 8:00 AM |
 | Feb 18, 2018 8:00 AM |
 | Feb 25, 2018 8:00 AM |
