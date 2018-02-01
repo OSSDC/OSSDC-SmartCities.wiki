@@ -5,7 +5,7 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 | Time (Eastern Time)      | Topic                     | Details  |
 | :------------------------ |:-------------------------:| :---------------------------:|
 | **Jan 21, 2018 8:00 AM** | **SmartCities**            | [[...]](#smartcities)        |
-| **Feb 4, 2018 8:00 AM**  | **SmartCities's Demos**    | [[...]](#demos)              |
+| **Feb 4, 2018 8:00 AM**  | **Demos**                  | [[...]](#demos)              |
 | Feb 11, 2018 8:00 AM |
 | Feb 18, 2018 8:00 AM |
 | Feb 25, 2018 8:00 AM |
