@@ -4,9 +4,8 @@ If you have not registered yet on OSSDC Slack, here you can get an invitation to
 
 | Time (Eastern Time)      | Topic                     | Details  |
 | :------------------------ |:-------------------------:| :---------------------------:|
-| **Jan 21, 2018 8:00 AM** | **SmartCities**               | [[...]](#smartcities)|
-| Jan 28, 2018 8:00 AM |
-| Feb 4, 2018 8:00 AM  |
+| **Jan 21, 2018 8:00 AM** | **SmartCities**            | [[...]](#smartcities)        |
+| **Feb 4, 2018 8:00 AM**  | **SmartCities's Demos**    | [[...]](#demos)              |
 | Feb 11, 2018 8:00 AM |
 | Feb 18, 2018 8:00 AM |
 | Feb 25, 2018 8:00 AM |
@@ -65,3 +64,11 @@ For this weekend we are looking at:
 
   to build 3D maps of our cities and then feed real data in these maps, simulate different scenarios, and help improve the infrastructure of smart cities.
 - As part of this we'll need **#3-mvp-smart-camera** to collect datasets and real-time data, with improved localization (GPS + IMU + Camera  and Lidar where possible), so traffic sign detection would be a good start, if possible on Android devices (they are cheap and have good GPS + IMU + Camera), that way we get more people to provide data.
+
+## Demos
+For this weekend we let focus on 4 demos:
+- object detection SSD, extend the one I have to traffic signs and lights detection
+- mono/stereo depth CNN based, SfMlearner
+- SLAM CNN based, CNN-SLAM
+- LKAS CNN based
+running them on [Colaboratory](https://colab.research.google.com)
