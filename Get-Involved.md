@@ -67,8 +67,10 @@ For this weekend we are looking at:
 
 ## Demos
 For this weekend we let focus on 4 demos:
+
 - object detection SSD, extend the one I have to traffic signs and lights detection
 - mono/stereo depth CNN based, SfMlearner
 - SLAM CNN based, CNN-SLAM
 - LKAS CNN based
+
 running them on [Colaboratory](https://colab.research.google.com)
